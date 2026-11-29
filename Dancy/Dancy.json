@@ -1,8 +1,8 @@
 {
     "Author": "kcuY",
     "Name": "Dancy",
-    "Punchline": "Change Emotes in Penumbra Mods.",
-    "Description": "Change Emotes in Penumbra Mods.",
+    "Punchline": "Move an FFXIV dance mod to another emote.",
+    "Description": "Remap a dance or animation in a Penumbra mod to a different FFXIV emote. Choose the mod, its source option and the emote you want to use.",
     "Tags": [
         "animation",
         "anims",
@@ -14,7 +14,7 @@
     "InternalName": "Dancy",
     "AssemblyVersion": "0.1.0",
     "TestingAssemblyVersion": "0.1.0",
-    "RepoUrl": "https://github.com/lnjanos",
+    "RepoUrl": "https://github.com/lnjanos/Dancy",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 13,
     "TestingDalamudApiLevel": 12,
