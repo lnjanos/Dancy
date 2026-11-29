@@ -1,8 +1,8 @@
 {
     "Author": "kcuY",
     "Name": "Dancy",
-    "Punchline": "Move an FFXIV dance mod to another emote.",
-    "Description": "Remap a dance or animation in a Penumbra mod to a different FFXIV emote. Choose the mod, its source option and the emote you want to use.",
+    "Punchline": "Move a dance mod to an emote you already have",
+    "Description": "If a dance mod replaces an emote you haven’t unlocked in FFXIV, use Dancy to bind its animation to one you already have. You can also give two dances separate triggers when they use the same emote.",
     "Tags": [
         "animation",
         "anims",

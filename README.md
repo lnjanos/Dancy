@@ -1,12 +1,14 @@
-# Dancy — Move an FFXIV dance mod to another emote
+# Dancy — Move a dance mod to an emote you already have
 
-Remap a dance or animation in a Penumbra mod to a different FFXIV emote. Choose the mod, its source option and the emote you want to use.
+If a dance mod replaces an emote you haven’t unlocked in FFXIV, use Dancy to bind its animation to one you already have. You can also give two dances separate triggers when they use the same emote.
 
-## Move a dance to another emote
+## Rebind a dance in Penumbra
 
-If two dance mods use the same emote, choose a different target emote for one of them. With Penumbra loaded, open `/dancy`, select the installed mod and choose **Scan mod for emote overrides**. Select the source option containing the animation, choose the target emote, then select **Create Dancy override**. Try the target emote in game with the mod enabled.
+1. With the mod installed in Penumbra, open `/dancy`, select the mod and choose **Scan mod for emote overrides**.
+2. Select the source option containing the dance. Choose an emote your character can use and click **Create Dancy override**.
+3. Select the new Dancy option in Penumbra, enable the mod for your character and try the target emote in game.
 
-For changing the music that plays with a dance, see [Soundy for Penumbra audio](https://github.com/lnjanos/yueImport).
+Dancy writes a separate option using copies of the animation files. You can switch back in Penumbra. To change the music that plays with the dance, see [Soundy](https://github.com/lnjanos/yueImport).
 
 ## Install Dancy in Dalamud
 
